@@ -1,0 +1,15 @@
+[project]
+name = "anima-autolora"
+version = "2.0.0"
+description = "Use Anima Base 1.0 LoRAs on Anima 2.9B and 3.8B without retraining. Also supports 2.9B LoRAs on 3.8B. AutoLoRA detects the model and remaps LoRA weights in memory. Works with built-in ComfyUI LoRA loaders and compatible third-party loaders."
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/weazzylee/ComfyUI-Anima-Toolkit"
+Issues = "https://github.com/weazzylee/ComfyUI-Anima-Toolkit/issues"
+
+[tool.comfy]
+PublisherId = "weazzylee"
+DisplayName = "Anima AutoLoRA — LoRA Compatibility for 2.9B & 3.8B"
